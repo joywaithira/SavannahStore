@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Homepage</title>
+    {% load static %}
+
+    <style>
+        h1{
+            text-align: center;
+            color: brown;
+
+        }
+
+    </style>
+
+    
+</head>
+<body>
+<h1>
+    <marquee behavior="" direction="">SavannahStore Web Application</marquee></h1>
+<a href="{% url 'services' %}">Our Services</a>
+<a href="{% url 'gallery' %}">Our Products </a>
+
+
+
+<p><span>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Assumenda exercitationem ipsum omnis perspiciatis quia veritatis. Architecto aspernatur dicta perferendis praesentium sapiente, suscipit. A dolore eveniet laborum non nulla quos sequi.</span><span>At atque dignissimos earum ipsa magnam omnis rem reprehenderit sequi sunt. Accusantium assumenda debitis enim inventore nisi, non officia porro rerum sapiente similique sint temporibus vitae voluptatum. Aperiam, modi voluptatem.</span><span>Accusamus ad adipisci, amet asperiores debitis dolores esse labore laudantium molestias obcaecati provident quia rem sequi, ut vel velit voluptas? Corporis earum et ipsum molestias quidem quo sequi sint temporibus?</span></p>
+
+<img src="{% static 'assets/flo.jpeg'  %}" alt="">
+
+</body>
+</html>
